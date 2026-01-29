@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="et">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Veisar OÜ - Professionaalsed kütte-, vee- ja kanalisatsioonisüsteemide lahendused. Property management and maintenance services in Estonia.">
+    <title>Veisar OÜ | Kütte- ja veesüsteemid, Haldusteenus</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span style="font-size: 1.8rem;">Veisar</span>
+            </a>
+
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active" data-i18n="nav.home">Avaleht</a></li>
+                    <li><a href="#services" class="nav-link" data-i18n="nav.services">Teenused</a></li>
+                    <li><a href="pages/about/index.html" class="nav-link" data-i18n="nav.about">Meist</a></li>
+                    <li><a href="pages/contact/index.html" class="nav-link" data-i18n="nav.contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="switchLang('et')">ET</button>
+                <button class="lang-btn" onclick="switchLang('en')">EN</button>
+                <button class="lang-btn" onclick="switchLang('ru')">RU</button>
+            </div>
+
+            <a href="pages/contact/index.html" class="btn btn-primary" style="margin-left: 1rem;"
+                data-i18n="header.cta">Küsi pakkumist</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="assets/images/hero-construction.png" alt="Construction background" class="hero-bg" id="hero-bg">
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero.title">Professionaalne kinnisvara haldus ja hooldus</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Usaldusväärne partner kütte-, vee- ja
+                kanalisatsioonisüsteemide lahendustes aastast 1997.</p>
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-accent" data-i18n="hero.cta_primary">Meie Teenused</a>
+                <a href="pages/contact/index.html" class="btn btn-primary"
+                    style="background: white; color: var(--color-primary);" data-i18n="hero.cta_secondary">Võta
+                    Ühendust</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="services.title">Meie põhitegevused</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="service.heating.title">Küttesüsteemid</h3>
+                    <p class="service-desc" data-i18n="service.heating.desc">Paigaldus, remont ja hooldus
+                        korteriühistutele ja eramajadele.</p>
+                    <a href="pages/services/heating.html" class="btn-link" style="color: var(--color-primary);">Loe
+                        lähemalt &rarr;</a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 22c4.97 0 9-4.03 9-9-4.5 0-9-9-9-9s-4.5 9-9 9c0 4.97 4.03 9 9 9zm0-16c3.08 0 5.61 4.7 6.47 7.56-.84-.57-1.72-.89-2.47-.96 0 0-3 5.4-4 6.4-1-1-4-6.4-4-6.4-.75.07-1.63.39-2.47.96.86-2.86 3.39-7.56 6.47-7.56z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="service.water.title">Vesi ja Kanalisatsioon</h3>
+                    <p class="service-desc" data-i18n="service.water.desc">Torutööd, avariiremont ja trasside ehitus.
+                    </p>
+                    <a href="pages/services/water.html" class="btn-link" style="color: var(--color-primary);">Loe
+                        lähemalt &rarr;</a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <svg class="service-icon-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title" data-i18n="service.management.title">Haldusteenus</h3>
+                    <p class="service-desc" data-i18n="service.management.desc">Terviklik kinnisvarahaldus
+                        korteriühistutele ja ärihoonetele.</p>
+                    <a href="pages/services/management.html" class="btn-link" style="color: var(--color-primary);">Loe
+                        lähemalt &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Veisar OÜ</h4>
+                    <p style="color: var(--text-light);">Usaldusväärne ehitus- ja hoolduspartner.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.contact">Kontakt</h4>
+                    <ul class="footer-links">
+                        <li>📍 Tallinn, Mustamäe, Kadaka tee 1</li>
+                        <li>📞 <a href="tel:+3726779040">+372 677 9040</a></li>
+                        <li>✉️ <a href="mailto:ivarvilop@gmail.com">ivarvilop@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer.links">Lingid</h4>
+                    <ul class="footer-links">
+                        <li><a href="pages/about/index.html">Meist</a></li>
+                        <li><a href="pages/contact/index.html">Küsi pakkumist</a></li>
+                        <li><a href="#">Privaatsuspoliitika</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 Veisar OÜ. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>
