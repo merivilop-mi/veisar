@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="et">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Veisar OÜ</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="../../css/style.css">
+    <style>
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: var(--radius-md);
+            font-family: var(--font-main);
+        }
+
+        .form-textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .contact-info-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            color: var(--color-primary);
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="../../index.html" class="logo">
+                <span style="font-size: 1.8rem;">Veisar</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../../index.html" class="nav-link" data-i18n="nav.home">Avaleht</a></li>
+                    <li><a href="../../index.html#services" class="nav-link" data-i18n="nav.services">Teenused</a></li>
+                    <li><a href="../about/index.html" class="nav-link" data-i18n="nav.about">Meist</a></li>
+                    <li><a href="index.html" class="nav-link active" data-i18n="nav.contact">Kontakt</a></li>
+                </ul>
+            </nav>
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="switchLang('et')">ET</button>
+                <button class="lang-btn" onclick="switchLang('en')">EN</button>
+                <button class="lang-btn" onclick="switchLang('ru')">RU</button>
+            </div>
+            <a href="index.html" class="btn btn-primary" style="margin-left: 1rem;" data-i18n="header.cta">Küsi
+                pakkumist</a>
+        </div>
+    </header>
+
+    <div style="height: 100px;"></div> <!-- Spacer -->
+
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title" data-i18n="contact.title">Võta meiega ühendust</h1>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div>
+                    <h3 style="margin-bottom: 2rem;">Kontaktandmed</h3>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Aadress</h4>
+                            <p>Kadaka tee 1, Tallinn, Harjumaa</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p><a href="tel:+3726779040">+372 677 9040</a></p>
+                            <p class="text-small" style="color: var(--text-light); font-size: 0.9rem;">Vastame
+                                tööpäeviti 9:00 - 17:00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p><a href="mailto:ivarvilop@gmail.com">ivarvilop@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div
+                        style="width: 100%; height: 250px; background: #eee; margin-top: 2rem; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2030.7300755919632!2d24.666992316086884!3d59.41490298168916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46929487c631e809%3A0x6b4c107409249764!2sKadaka%20tee%201%2C%2010621%20Tallinn!5e0!3m2!1sen!2see!4v1646222222222!5m2!1sen!2see"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div style="background: var(--bg-light); padding: 2rem; border-radius: var(--radius-md);">
+                    <h3 style="margin-bottom: 1.5rem;" data-i18n="form.title">Saada päring</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label">Nimi</label>
+                            <input type="text" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">E-mail</label>
+                            <input type="email" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Telefon</label>
+                            <input type="tel" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Teenus</label>
+                            <select class="form-select">
+                                <option value="heating">Küttesüsteemid</option>
+                                <option value="water">Vesi ja Kanalisatsioon</option>
+                                <option value="management">Haldus</option>
+                                <option value="other">Muu</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Sõnum</label>
+                            <textarea class="form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Saada Sõnum</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="copyright">
+                &copy; 2024 Veisar OÜ.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../js/translations.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../js/chatbot.js"></script>
+</body>
+
+</html>
